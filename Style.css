@@ -1,0 +1,223 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    margin: 0 auto;
+    width: 1200px;
+}
+
+.container > header {
+    width: 100%;
+    height: 140px;
+    background-color: rgb(96, 135, 240);
+    position: relative;
+}
+
+.container > header > .logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    position: absolute;
+    left: 20px;
+    top: 20px;
+}
+
+.container > header > .logo > img {
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.container > header > .action {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-weight: bold;
+    color: #000000
+}
+
+.container > nav {
+    background-color: beige;
+    height: 50px;
+}
+
+.container > nav > ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    gap: 30px;
+    list-style: none;
+}
+
+.container > nav > ul > li > a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.container > nav > ul > li > a:hover {
+    color: red;
+}
+
+.banner {
+    width: 100%;
+    height: 680px; 
+    overflow: hidden; 
+    margin: 0;
+    padding: 0;
+  }
+  
+  .banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block; 
+  }
+
+main {
+    padding: 20px 0;
+}
+
+.best-seller {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.product-list {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.sanpham {
+    width: 23%;
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    background-color: #fff;
+}
+
+.sanpham img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.sanpham p {
+    font-weight: bold;
+    color: red;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.cuoi-trang {
+    width: 30%;
+}
+
+.cuoi-trang h4 {
+    margin-bottom: 10px;
+    color: aqua;
+}
+
+.cuoi-trang p {
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #555;
+    padding-top: 10px;
+    font-size: 14px;
+}
+
+.ao {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+  .aone img {
+    width: 100%;
+    height: 320px;      
+    object-fit: contain;
+    display: block;
+  }
+
+.aone {
+    width: 23%;        
+    min-width: 100px;  
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    background-color: #fff;
+    box-sizing: border-box; 
+  }
+  .aone p {
+    font-weight: bold;
+    color: red;
+  }
+
+  #tintuc {
+    width: 90%;
+    margin: 40px auto;
+    font-family: Arial, sans-serif;
+}
+
+#tintuc h2 {
+    text-align: center;
+    color: red;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+#listproduct {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+
+.product h3 {
+    font-size: 17px;
+    color: #333;
+    margin: 8px 0;
+}
+
+.product p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+
+
+
+
+
+ 
